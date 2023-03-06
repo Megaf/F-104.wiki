@@ -15,7 +15,7 @@ Please consider using Imperial units, since these are the units used in the manu
 # Tail Data
 | F-104 Variant | Sub-variant | HTail Area | HTail Arm | HTail Span | VTail Area | VTail Arm |
 |---------------|-------------|------------|-----------|------------|------------|-----------|
-| S             | ASA/M       | 48.20      | ??        | 11.91      | ??         | ??        |
+| S             | ASA/M       | 48.2       | ??        | 11.91      | 43.2       | ??        |
 
 # Inertia [slug*ft2]
 | F-104 Variant | Sub-variant | Inertia Ixx | Inertia Iyy | Inertia Izz |
@@ -25,4 +25,4 @@ Please consider using Imperial units, since these are the units used in the manu
 # Engine
 | F-104 Variant | Sub-variant | Engine Model | Dry Thrust | Wet Thrust | Overall Pressure Ratio |
 |---------------|-------------|--------------|------------|------------|------------------------|
-| S             | ASA/M       | J79-GE-19    |11,870 lbf??| 17,900 lbf | ??                     |
+| S             | ASA/M       | J79-GE-19    | 11,870 lbf | 17,900 lbf | 13.5                   |
