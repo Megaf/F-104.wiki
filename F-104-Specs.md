@@ -5,7 +5,7 @@ Please consider using Imperial units, since these are the units used in the manu
 # Physical Specs (Without wing tip tanks)
 | F-104 Variant | Sub-variant | Wing Span | Length | Empty Weight | MTOW | Stall Speed VS1 (No flaps/Clean) |
 |---------------|-------------|-----------|--------|--------------|------|----------------------------------|
-| S             | ASA/M       | 21.94     | 54.77  |              |      |                                  | 
+| S             | ASA/M       | 21.94     | 54.77  |              |      | 180 Knots                        | 
 
 # Wing Data
 | F-104 Variant | Sub-variant | Area | Aspect Ratio | Taper Ratio | Dihedral | Sweep |
