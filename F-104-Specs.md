@@ -25,4 +25,4 @@ Please consider using Imperial units, since these are the units used in the manu
 # Engine
 | F-104 Variant | Sub-variant | Engine Model | Dry Thrust | Wet Thrust | Overall Pressure Ratio |
 |---------------|-------------|--------------|------------|------------|------------------------|
-| S             | ASA/M       | J79-GE-19    |11,870 lbf??|17,900 lbf??| ??                     |
+| S             | ASA/M       | J79-GE-19    |11,870 lbf??| 17,900 lbf | ??                     |
